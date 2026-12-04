@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Renato Gouveia · Desenvolvedor full stack</title>
+    <meta
+      name="description"
+      content="Portfólio de Renato Gouveia: desenvolvedor full stack com formação em Engenharia Mecânica. Projetos em web, dados e visão computacional."
+    />
+    <meta property="og:title" content="Renato Gouveia · Desenvolvedor full stack" />
+    <meta
+      property="og:description"
+      content="Projetos em web, dados e visão computacional, de um engenheiro mecânico que migrou para software."
+    />
+    <link rel="canonical" href="https://rpgouveia.github.io/" />
+    <link rel="alternate" hreflang="pt-BR" href="https://rpgouveia.github.io/?lang=pt" />
+    <link rel="alternate" hreflang="en" href="https://rpgouveia.github.io/?lang=en" />
+    <link rel="alternate" hreflang="x-default" href="https://rpgouveia.github.io/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="pt_BR" />
+    <meta property="og:locale:alternate" content="en_US" />
+    <meta property="og:url" content="https://rpgouveia.github.io/" />
+    <meta property="og:image" content="https://rpgouveia.github.io/og-image.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta
+      property="og:image:alt"
+      content="Folha de desenho técnico com o nome Renato Gouveia e a frase: Antes de escrever código, eu desenho o problema."
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="theme-color" content="#eef1ef" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <!-- Aplica o tema salvo antes da primeira pintura, para quem escolheu o escuro não ver
+         um clarão branco ao abrir. A lógica completa fica em src/theme.ts. -->
+    <script>
+      try {
+        var saved = localStorage.getItem('theme')
+        var dark = saved ? saved === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches
+        document.documentElement.dataset.theme = dark ? 'dark' : 'light'
+        document.querySelector('meta[name="theme-color"]').content = dark ? '#0f1d2e' : '#eef1ef'
+      } catch (e) {}
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
